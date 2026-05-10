@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Consortium</string>
+    <string name="app_logo">Logo de Consortium</string>
+    <string name="name">Nom du commerçant</string>
+    <string name="account_name_icon">Icon du nom du compte</string>
+    <string name="open">Ouvrir</string>
+    <string name="refresh">Chargement</string>
+    <string name="upload">Téléverser</string>
+    <string name="bon_retour">Bon retour %1$s!</string>
+    <string name="livraison">Livraison</string>
+</resources>

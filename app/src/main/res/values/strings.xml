@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name" translatable="false">Consortium</string>
+    <string name="app_logo">Consortium Logo</string>
+    <string name="name">Merchant Name</string>
+    <string name="account_name_icon">Account Name Icon</string>
+    <string name="open">Open</string>
+    <string name="refresh">Loading</string>
+    <string name="upload">Upload</string>
+    <string name="credit" translatable="false">Ubert Guertin - 2026</string>
+    <string name="livraison">Delivery</string>
+    <string name="yefrium" translatable="false">yefrium</string>
+    <string name="ewhyx" translatable="false">ewhyx</string>
+    <string name="gloylium" translatable="false">gloylium</string>
+    <string name="blierium" translatable="false">blierium</string>
+    <string name="smiathil" translatable="false">smiathil</string>
+    <string name="bon_retour">Welcome back %1$s!</string>
+</resources>
